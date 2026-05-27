@@ -1,0 +1,20 @@
+# Target/Build directories
+hospital-management-main/target/
+**/target/
+**/*.class
+**/*.log
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Local env files
+.env
+.env.local
+
+# OS files
+Thumbs.db
+.DS_Store
